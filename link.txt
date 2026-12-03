@@ -1,1 +1,1 @@
-https://bookmark-lover-brad-dining.trycloudflare.com
+https://api.trycloudflare.com
